@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lernspace.app",
+      "sha256_cert_fingerprints": [
+        "B6:43:EF:7E:4D:8F:94:DB:88:C2:4C:A6:CF:B7:18:38:5B:D7:B1:E1:09:1A:18:20:FF:12:80:51:E8:D3:44:E4"
+      ]
+    }
+  }
+]
